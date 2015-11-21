@@ -1,1 +1,1 @@
-School project, code comments in polish.
+\
